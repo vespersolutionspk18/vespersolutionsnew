@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <>
     <HeroUpdated
-      title="Ready to expand your reach?"
+      title="Ready to grow your reach?"
     />
     <div className="mt-[120px]">
       

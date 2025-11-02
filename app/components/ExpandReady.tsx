@@ -94,7 +94,7 @@ const ExpandReady = () => {
     <div className="overflow-hidden block">
       <div className="flex h-[35vh] lg:h-[100vh] js-trigger-2250">
         <div className="shrink-0 text-[20vw] sm:text-[18vw] md:text-[22vw] font-medium tracking-tight leading-tight lg:text-[16vw] 4xl:text-[14vw] js-heading-2250">
-          Ready To Expand?
+          Ready To Scale?
         </div>
       </div>
     </div>

@@ -58,7 +58,7 @@ const Footer = () => {
 
               {/* Newsletter Title */}
               <h2 className="inline-flex flex-wrap text-balance relative text-left justify-start text-white text-xl/none sm:text-2xl/none xl:text-3xl/none 4xl:text-4xl/none font-medium tracking-tight js-heading">
-                Stay updated with Expand news
+                Stay updated with our latest news
               </h2>
 
               {/* Newsletter Form */}
