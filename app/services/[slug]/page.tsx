@@ -1485,8 +1485,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
           <LeftRight
             imageSrc={service.images.whyExpand || service.images.card}
-            imageAlt={`Why choose Expand for ${service.title}`}
-            label="Why Expand"
+            imageAlt={`Why choose Vesper for ${service.title}`}
+            label="Why Vepser"
             title="Why Businesses Choose Us"
             accordion={slug === 'strategy-growth' ? [
             {

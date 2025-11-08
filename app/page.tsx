@@ -10,6 +10,7 @@ import ExpandReady from "./components/ExpandReady";
 import Footer from "./components/Footer";
 import Hero from "./home/Hero";
 import AboutUs from "./home/AboutUs";
+import HeroUpdated from "./components/HeroUpdated";
 
 
 
@@ -17,7 +18,12 @@ import AboutUs from "./home/AboutUs";
 export default function Home() {
   return (
     <>
-    <Hero />
+    <div className="hidden lg:block">
+<Hero />
+    </div>
+    <div className="block lg:hidden">
+<HeroUpdated />
+    </div>
     <AboutUs />
     <OurServices />
 

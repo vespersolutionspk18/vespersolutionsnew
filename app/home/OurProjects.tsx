@@ -221,7 +221,7 @@ const OurProjects = () => {
     <section ref={sectionRef} className="w-full pb-12 xl:pb-24">
       <div className="w-full px-4 md:px-7">
         <div ref={triggerRef} className="w-full relative flex overflow-visible">
-          <div ref={containerRef} className="w-full h-screen md:sticky md:top-0">
+          <div ref={containerRef} className="w-full h-screen md:sticky md:top-0 py-5 lg:py-8 xl:py-10">
             <div className="w-full h-full overflow-hidden bg-[#111212] rounded-3xl grid grid-cols-12 px-5 lg:pl-8 lg:pr-8 xl:pl-10 xl:pr-10">
 
               {/* Left Column - Project Names (Desktop Only) */}

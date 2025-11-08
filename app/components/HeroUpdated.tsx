@@ -248,9 +248,7 @@ const HeroUpdated: React.FC<HeroUpdatedProps> = ({
   return (
     <div className="relative w-full bg-grey-100 mb-32 lg:mb-48">
       {/* Header */}
-      <div className="relative" style={{ zIndex: 9999 }}>
-        <Header />
-      </div>
+      <Header />
 
       {/* Mobile Version - w-full md:hidden */}
       <div className="w-full md:hidden">

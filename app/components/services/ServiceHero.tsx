@@ -7,7 +7,7 @@ interface ServiceHeroProps {
 
 export default function ServiceHero({ label, title }: ServiceHeroProps) {
   return (
-    <section className="w-full py-12 | xl:pt-24">
+    <section className="w-full pt-24 md:pt-28 pb-12 | xl:pt-32 xl:pb-24">
       <div className="w-full px-4 | md:px-7">
         <div className="w-full flex justify-between items-start | flex-col | md:flex-row | gap-x-3 | md:gap-x-5 gap-y-3 | md:gap-y-5">
           {/* Left: Label */}

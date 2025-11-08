@@ -93,7 +93,7 @@ const ServicesList = () => {
   }, [])
 
   return (
-    <section className="w-full pt-12 xl:pt-24">
+    <section className="w-full pt-12 xl:pt-24 overflow-x-hidden">
       <div className="w-full px-0">
         <div ref={triggerRef} className="w-full">
           <div className="flex flex-col items-start sticky top-0">

@@ -29,7 +29,7 @@ export default function RootLayout({
         <script src="https://kit.fontawesome.com/711261502f.js" crossOrigin="anonymous" async />
       </head>
       <body
-        className={`${geistMono.variable} antialiased`}
+        className={`${geistMono.variable} antialiased overflow-x-hidden`}
       >
         <SmoothScroll />
         <MegaMenuProvider>

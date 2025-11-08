@@ -124,18 +124,18 @@ export default function ChannelsCarousel({ title, channels }: ChannelsCarouselPr
   }, [isMounted]);
 
   return (
-    <section className="w-full pb-6 | xl:pb-12">
-      <div className="w-full px-4 | md:px-7">
+    <section className="w-full pb-6 xl:pb-12">
+      <div className="w-full px-4 md:px-7">
         <div className="grid grid-cols-20 w-full gap-y-2">
           {/* Left: Title */}
-          <div className="col-span-20 flex items-center | md:col-span-4 | lg:col-span-3 | xl:col-span-2">
+          <div className="col-span-20 flex items-center md:col-span-4 lg:col-span-3 xl:col-span-2">
             <h2 className="inline-flex flex-wrap text-balance relative   text-left justify-start text-grey-900 text-sm/tight font-sans-primary font-medium tracking-tight js-heading sm:max-w-32">
               {title}
             </h2>
           </div>
 
           {/* Right: Carousel with blur edges */}
-          <div className="relative w-full col-span-20 | md:col-span-16 | lg:col-span-17 | xl:col-span-18">
+          <div className="relative w-full col-span-20 md:col-span-16 lg:col-span-17 xl:col-span-18">
             {/* Blur overlays */}
             <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-grey-100 to-transparent z-10 pointer-events-none"></div>
             <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-grey-100 to-transparent z-10 pointer-events-none"></div>
@@ -143,18 +143,18 @@ export default function ChannelsCarousel({ title, channels }: ChannelsCarouselPr
             <div className="w-full relative overflow-hidden z-0">
               <div
                 ref={containerRef}
-                className="flex relative z-0 overflow-hidden w-[120vw] | js-container"
+                className="flex relative z-0 overflow-hidden w-full lg:w-[120vw] js-container"
               >
-                <div ref={swiperRef} className="w-full | swiper">
-                  <div className="!ease-linear | swiper-wrapper">
+                <div ref={swiperRef} className="w-full swiper">
+                  <div className="!ease-linear swiper-wrapper">
                     {channels.map((channel) => {
                       const Icon = iconMap[channel.iconName.toLowerCase()];
                       if (!Icon) return null;
                       return (
                         <div key={channel.id} className="swiper-slide">
-                          <div className="w-20 py-5 relative | lg:w-24">
+                          <div className="w-20 py-5 relative lg:w-24">
                             <div className="w-full h-full relative flex items-center justify-center">
-                              <Icon className="w-10 h-10 | lg:w-12 lg:h-12 text-black" />
+                              <Icon className="w-10 h-10 lg:w-12 lg:h-12 text-black" />
                             </div>
                           </div>
                         </div>

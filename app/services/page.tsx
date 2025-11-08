@@ -12,7 +12,7 @@ const ServicesPage = () => {
   return (
     <>
       <Header />
-      <main>
+      <main className="overflow-x-hidden">
         <ServicesHero />
         <ServicesList />
         <LeadChange />

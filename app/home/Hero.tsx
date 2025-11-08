@@ -246,9 +246,7 @@ const Hero = () => {
       className="relative w-full overflow-hidden"
       style={{ height: '140vh', backgroundColor: 'rgba(239, 238, 236, 1)' }}
     >
-      <div className="relative" style={{ zIndex: 9999 }}>
-        <Header />
-      </div>
+      <Header />
       <div
         ref={canvasRef}
         className="absolute"

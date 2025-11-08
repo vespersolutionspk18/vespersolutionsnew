@@ -144,20 +144,20 @@ export default function ServiceCards({ cards }: ServiceCardsProps) {
   }, [swiperReady]);
 
   return (
-    <section className="w-full pb-12 | xl:pb-24">
+    <section className="w-full pb-12 xl:pb-24">
       <div className="w-full px-0">
-        <div className="grid grid-cols-12 | gap-x-3 | md:gap-x-5 gap-y-3 | md:gap-y-7">
-          <div className="col-span-12">
+        <div className="grid grid-cols-12 gap-x-3 md:gap-x-5 gap-y-3 md:gap-y-7">
+          <div className="col-span-12 overflow-hidden">
             <div
               ref={containerRef}
-              className="flex relative z-0 overflow-hidden w-full | pointer-fine:w-[120vw]"
+              className="flex relative z-0 overflow-hidden w-full lg:w-[120vw]"
             >
-              <div ref={swiperRef} className="w-full | swiper">
-                <div className="!ease-linear | swiper-wrapper">
+              <div ref={swiperRef} className="w-full swiper">
+                <div className="!ease-linear swiper-wrapper">
                   {duplicatedCards.map((card, index) => (
-                    <div key={`${card.id}-${index}`} className="swiper-slide | px-1.5 | md:px-2.5">
+                    <div key={`${card.id}-${index}`} className="swiper-slide px-1.5 md:px-2.5">
                       <div
-                        className="w-full flex flex-col bg-white rounded-2xl p-3 | md:h-[50vw] | lg:rounded-3xl lg:h-[30vw] | 3xl:h-[22vw]"
+                        className="w-full flex flex-col bg-white rounded-2xl p-3 md:h-[50vw] lg:rounded-3xl lg:h-[30vw] 3xl:h-[22vw]"
                         onMouseEnter={() => setHoveredCard(card.id)}
                         onMouseLeave={() => setHoveredCard(null)}
                       >

@@ -6,7 +6,7 @@ import Button from '@/app/components/Button'
 
 const ContactHero = () => {
   return (
-    <section className="w-full pb-12 xl:pb-24">
+    <section className="w-full pt-24 md:pt-28 pb-12 xl:pt-32 xl:pb-24">
       <div className="w-full px-4 md:px-7">
         <div className="grid grid-cols-12 gap-x-3 md:gap-x-5 gap-y-3 md:gap-y-5">
           {/* Left Section - Image Card with Backdrop Blur Overlay */}

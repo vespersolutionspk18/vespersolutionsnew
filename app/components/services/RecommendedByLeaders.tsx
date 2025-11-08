@@ -105,7 +105,7 @@ export default function RecommendedByLeaders() {
   }, [activeIndex]);
 
   return (
-    <section className="w-full pb-12 xl:pb-24">
+    <section className="w-full pb-12 xl:pb-24 overflow-x-hidden">
       <div className="w-full px-4 md:px-7">
         <div className="grid grid-cols-12 bg-grey-900 rounded-3xl py-14 lg:py-24 gap-y-3 md:gap-y-7">
 
@@ -149,7 +149,7 @@ export default function RecommendedByLeaders() {
           </div>
 
           {/* Carousel Section */}
-          <div className="col-span-12">
+          <div className="col-span-12 overflow-hidden">
 
             {/* Carousel Container */}
             <div

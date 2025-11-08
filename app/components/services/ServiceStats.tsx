@@ -20,7 +20,7 @@ const StatisticNumber = ({ value, isMobile = false }: { value: string; isMobile?
   return (
     <div
       className={`inline-flex flex-col items-start relative overflow-hidden font-medium tracking-tight leading-none ${
-        isMobile ? 'text-7xl | lg:text-8xl text-grey-900' : 'text-7xl | lg:text-8xl text-grey-900'
+        isMobile ? 'text-5xl sm:text-6xl text-grey-900' : 'text-7xl lg:text-8xl text-grey-900'
       } js-statistic`}
       data-value={value}
       style={{ filter: 'blur(20px)' }}
@@ -86,35 +86,29 @@ export default function ServiceStats({ stats }: ServiceStatsProps) {
   }, []);
 
   return (
-    <section className="w-full pb-12 | xl:pb-24">
-      <div className="w-full px-0" ref={sectionRef}>
-        {/* Mobile Carousel */}
-        <div className="w-full | lg:hidden">
-          <div className="w-full overflow-x-auto">
-            <div className="flex gap-x-4 px-4">
-              {stats.map((stat, index) => (
-                <div key={index} className="flex-shrink-0 w-[calc(100%-2rem)]">
-                  <div className="flex flex-col items-start border-l border-grey-200 pt-5 pl-5">
-                    <div className="flex items-end gap-x-2">
-                      <StatisticNumber value={stat.value} isMobile={true} />
-                      {stat.suffix && (
-                        <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-3xl/none | lg:text-5xl/none | xl:text-6xl/none | 3xl:text-7xl/0.9 font-sans-primary font-medium tracking-tight js-heading -translate-y-4">
-                          {stat.suffix}
-                        </div>
-                      )}
-                    </div>
-                    <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-md/tight | lg:text-lg/tight | xl:text-xl/tight | 4xl:text-2xl/none font-sans-primary font-medium tracking-tight js-heading -mt-2 mb-4">
-                      {stat.label}
-                    </div>
+    <section className="w-full pb-12 xl:pb-24 overflow-x-hidden">
+      <div className="w-full px-4 md:px-7" ref={sectionRef}>
+        {/* Mobile & Tablet - Vertical Stack Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:hidden">
+          {stats.map((stat, index) => (
+            <div key={index} className="flex flex-col items-start border-l border-grey-200 pl-5 pt-5 pb-2">
+              <div className="flex items-end gap-x-2">
+                <StatisticNumber value={stat.value} isMobile={true} />
+                {stat.suffix && (
+                  <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-2xl/none sm:text-3xl/none font-sans-primary font-medium tracking-tight js-heading -translate-y-2 sm:-translate-y-3">
+                    {stat.suffix}
                   </div>
-                </div>
-              ))}
+                )}
+              </div>
+              <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-sm/tight sm:text-base/tight font-sans-primary font-medium tracking-tight js-heading mt-2">
+                {stat.label}
+              </div>
             </div>
-          </div>
+          ))}
         </div>
 
-        {/* Desktop Grid */}
-        <div className="justify-between pl-7 pr-7 hidden | lg:flex lg:pr-12 | xl:pr-32">
+        {/* Desktop - Horizontal Flex */}
+        <div className="justify-between hidden lg:flex lg:pr-5 xl:pr-25">
           {stats.map((stat, index) => (
             <div key={index} className="relative">
               {/* Stat Content */}
@@ -122,12 +116,12 @@ export default function ServiceStats({ stats }: ServiceStatsProps) {
                 <div className="flex items-end gap-x-2">
                   <StatisticNumber value={stat.value} isMobile={false} />
                   {stat.suffix && (
-                    <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-3xl/none | lg:text-5xl/none | xl:text-6xl/none | 3xl:text-7xl/0.9 font-sans-primary font-medium tracking-tight js-heading -translate-y-4">
+                    <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-3xl/none lg:text-5xl/none xl:text-6xl/none 3xl:text-7xl/0.9 font-sans-primary font-medium tracking-tight js-heading -translate-y-4">
                       {stat.suffix}
                     </div>
                   )}
                 </div>
-                <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-md/tight | lg:text-lg/tight | xl:text-xl/tight | 4xl:text-2xl/none font-sans-primary font-medium tracking-tight js-heading -mt-2 mb-4">
+                <div className="inline-flex flex-wrap text-balance relative text-left justify-start text-grey-900 text-md/tight lg:text-lg/tight xl:text-xl/tight 4xl:text-2xl/none font-sans-primary font-medium tracking-tight js-heading -mt-2 mb-4">
                   {stat.label}
                 </div>
               </div>

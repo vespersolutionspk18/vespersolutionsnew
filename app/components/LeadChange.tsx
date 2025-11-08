@@ -184,11 +184,12 @@ const LeadChange: React.FC<LeadChangeProps> = ({
   }, [isHovered]);
 
   return (
-    <div
-      ref={containerRef}
-      className="w-full overflow-hidden py-8 sm:py-10 lg:py-26 relative lg:[&_*]:cursor-none"
-      style={{ cursor: isHovered ? 'none' : 'default' }}
-    >
+    <section className="w-full overflow-x-hidden">
+      <div
+        ref={containerRef}
+        className="w-full overflow-hidden py-8 sm:py-10 lg:py-26 relative lg:[&_*]:cursor-none"
+        style={{ cursor: isHovered ? 'none' : 'default' }}
+      >
       {/* Marquee wrapper */}
       <div
         ref={marqueeWrapperRef}
@@ -222,6 +223,7 @@ const LeadChange: React.FC<LeadChangeProps> = ({
         </Button>
       </div>
     </div>
+    </section>
   );
 };
 

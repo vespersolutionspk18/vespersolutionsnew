@@ -140,7 +140,7 @@ export default function PartOfPackage() {
   }, [isMounted]);
 
   return (
-    <section className="w-full pb-12 xl:pb-24 bg-grey-100">
+    <section className="w-full pb-12 xl:pb-24 bg-grey-100 overflow-x-hidden">
       <div className="w-full px-0">
         <div className="grid grid-cols-12 gap-x-3 md:gap-x-5 gap-y-3 md:gap-y-7">
           <div className="col-span-12 px-4 md:px-7">
@@ -162,11 +162,11 @@ export default function PartOfPackage() {
           </div>
 
           {/* Carousel Container */}
-          <div className="col-span-12">
+          <div className="col-span-12 overflow-hidden">
             <div className="overflow-hidden">
               <div
                 ref={containerRef}
-                className="flex relative z-0 w-full pointer-fine:w-[120vw]"
+                className="flex relative z-0 w-full lg:w-[120vw]"
               >
                 <div ref={swiperRef} className="swiper w-full">
                   <div className="swiper-wrapper ease-linear">

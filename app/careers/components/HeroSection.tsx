@@ -6,7 +6,7 @@ import { motion } from 'framer-motion'
 
 const HeroSection: React.FC = () => {
   return (
-    <section className="w-full py-0">
+    <section className="w-full pt-20 md:pt-24 pb-0">
       <div className="w-full px-0">
         <div className="w-full h-screen p-2">
           <div className="w-full h-full overflow-hidden bg-grey-900 rounded-3xl relative">

@@ -193,7 +193,7 @@ const AboutHero = () => {
   ]
 
   return (
-    <section className="w-full py-0">
+    <section className="w-full pt-20 md:pt-24 pb-0">
       <div className="w-full px-0">
         {/* Hidden images for cursor trail */}
         <div className="hidden">

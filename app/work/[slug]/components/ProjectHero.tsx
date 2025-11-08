@@ -26,10 +26,10 @@ export default function ProjectHero({
   slug
 }: ProjectHeroProps) {
   return (
-    <section className="w-full py-0">
+    <section className="w-full pt-20 md:pt-24 pb-0">
       <div className="w-full px-4 md:px-7">
         {/* Hero Card */}
-        <div className="w-full h-[calc(100svh-6rem)] lg:h-[calc(100svh-12rem)]">
+        <div className="w-full h-[calc(100svh-10rem)] md:h-[calc(100svh-12rem)] lg:h-[calc(100svh-14rem)]">
           <div className="w-full h-full overflow-hidden grid bg-grey-900 rounded-3xl">
 
             {/* Background Image Layer */}
