@@ -103,7 +103,7 @@ const OurServices = () => {
                 <h2 className="inline-flex flex-wrap text-balance relative pointer-fine:pr-1 pointer-fine:pb-2 pointer-fine:mt-4 pointer-fine:-mb-3 text-left justify-start text-gray-900 text-6xl/tight md:text-7xl/none lg:text-7xl/none 2xl:text-8xl/[0.9] font-medium tracking-tight">
                   <div className="flex flex-wrap relative pointer-fine:-mt-6 pointer-fine:pb-6 pointer-fine:overflow-hidden text-left justify-start items-center">
                     <div className="inline">Our</div>
-                    <div className="inline shrink-0 flex relative overflow-hidden bg-black/5 mx-3 pointer-fine:mx-2 aspect-square h-[0.9em] rounded-md">
+                    <div className=" shrink-0 flex relative overflow-hidden bg-black/5 mx-3 pointer-fine:mx-2 aspect-square h-[0.9em] rounded-md">
                       <div className="w-full h-full relative">
                         <picture>
                           <img
